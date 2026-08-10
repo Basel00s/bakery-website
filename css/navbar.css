@@ -1,0 +1,32 @@
+.logo{
+    width: 170px;
+    
+}
+.leftpart{
+    
+}
+.navbar{
+    margin-top: 20px;
+    display: grid;
+    grid-template-areas: "leftside rightside";
+}
+
+.rightside a{
+    color: white;
+    text-decoration: none;
+    float: left;
+    margin-right: 40px;
+
+}
+.rightside a:hover{
+    color: #a87b4f;
+}
+.ul{
+    list-style: none;
+}
+.rightside {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    flex-direction: column;
+}

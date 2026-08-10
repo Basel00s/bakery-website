@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+:root {
+  --primary: #8e7754;
+  --accent: #d74b39;
+  --bg: #f8f8f8;
+  --text: #303030;
+  --text-muted: #686868;
+  --radius: 8px;
+  --font: 'Georgia', serif;
+
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1200px;
+  
+}
+li{
+  text-decoration: none;
+}
+ul{
+  list-style: none;
+}

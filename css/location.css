@@ -1,0 +1,27 @@
+.rightlocation img {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  width: 600px;
+  padding-left: 60px;
+}
+.locationcontent {
+  display: grid;
+  grid-template-areas: "leftlocation rightlocation";
+}
+.rightlocation {
+  grid-area: rightlocation;
+}
+.leftlocation {
+  grid-area: leftlocation;
+}
+.ourlocation {
+  background-color: #f8f8f8;
+}
+.leftlocation h2 {
+  margin-top: 130px;
+  margin-bottom: 50px;
+}
+.leftlocation p {
+  margin-bottom: 50px;
+
+}
